@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Cat Feeder</string>
+    <string name="notification_channel_id">ChannelID</string>
+</resources>
+    <!-- res/values/strings.xml -->

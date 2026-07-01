@@ -13,3 +13,12 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Local JDK installation — do not commit, every machine has its own JDK
+oracleJdk-26/
+
+# Firebase credentials — contains API keys, do not commit to public repos
+app/google-services.json
+
+# Arduino Secrets
+secrets.h
